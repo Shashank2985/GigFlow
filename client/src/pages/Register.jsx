@@ -131,13 +131,13 @@ const Register = () => {
                     <button
                         type="submit"
                         disabled={isLoading}
-                        className="w-full bg-upwork-green hover:bg-upwork-green-hover text-white font-bold py-2.5 rounded-full transition duration-300 shadow-md transform active:scale-95 disabled:opacity-70"
+                        className="w-full bg-[#14a800] hover:bg-[#14a800] font-bold py-2.5 rounded-full transition duration-300 shadow-md transform active:scale-95 disabled:opacity-70 text-black"
                     >
                         {isLoading ? 'Creating Account...' : 'Create my account'}
                     </button>
                 </form>
 
-                <div className="mt-8 pt-6 border-t border-gray-100 text-center">
+                <div className=" pt-3 border-t border-gray-100 text-center">
                     <p className="text-gray-600">Already have an account? <Link to="/login" className="text-upwork-green font-bold hover:underline">Log In</Link></p>
                 </div>
             </div>

@@ -100,7 +100,7 @@ const Login = () => {
                     </button>
                 </form>
 
-                <div className="mt-8 pt-6 border-t border-gray-100 text-center">
+                <div className="pt-3 border-t border-gray-100 text-center">
                     <p className="text-gray-600">Don't have an account? <Link to="/register" className="text-upwork-green font-bold hover:underline">Sign Up</Link></p>
                 </div>
             </div>
