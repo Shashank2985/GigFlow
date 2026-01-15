@@ -7,9 +7,6 @@ let socket;
 export const initiateSocketConnection = (token) => {
     socket = io(SOCKET_URL, {
         withCredentials: true,
-        extraHeaders: {
-            Authorization: `Bearer ${token}`,
-        },
     });
     console.log('Connecting socket...');
 };
